@@ -25,3 +25,11 @@ Repositorio con contenidos de la asignatura Entornos de Desarrollo.
 
 ## 🚧 Estado
 En construcción. Iré añadiendo nuevos archivos de la asignatura.
+
+## 👨‍💻 Autor
+
+Yessica Ramos Louriana
+
+## 📅 Curso académico
+
+1ºDAW
