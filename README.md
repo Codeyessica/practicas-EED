@@ -1,6 +1,6 @@
 # 🛠️ Prácticas de Entornos de Desarrollo
 
-Repositorio del módulo Entornos de Desarrollo del ciclo de Desarrollo de Aplicaciones Web (DAW), en el IES Playamar.
+Repositorio con contenidos de la asignatura Entornos de Desarrollo.
 
 ## 📂 Contenido
 - [`Practica_de_GIT`](Practica_de_GIT.pdf): práctica de Git con capturas de la consola.
